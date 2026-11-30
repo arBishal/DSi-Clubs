@@ -3,16 +3,19 @@ import type { Club, Faq, Stat, Testimonial } from '../landing.types';
 /**
  * Landing content service.
  *
- * The DSI Club landing page is content-driven (stats, clubs, testimonials,
+ * The DSi Klubs landing page is content-driven (stats, clubs, testimonials,
  * FAQs). These would normally be `httpClient.get(...)` calls to the backend
  * (see docs/frontend.md — Service Pattern); until that endpoint exists we
  * resolve local fixtures so the TanStack Query wiring is real and swappable.
+ *
+ * NOTE: stats/testimonials below are realistic PLACEHOLDERS, not real figures —
+ * swap for verified data before go-live (see landing-redesign.md §3).
  */
 
 const STATS: Stat[] = [
-  { id: 'engineers', value: '500+', label: 'Active engineers' },
-  { id: 'sessions', value: '45+', label: 'Weekly study sessions' },
-  { id: 'support', value: '100%', label: 'Peer support rate' },
+  { id: 'members', value: '120+', label: 'Club members' },
+  { id: 'clubs', value: '6', label: 'Active clubs' },
+  { id: 'certs', value: '40+', label: 'Certifications earned' },
 ];
 
 const CLUBS: Club[] = [
@@ -25,21 +28,25 @@ const CLUBS: Club[] = [
     id: 'java',
     name: 'Java',
     blurb: 'Spring Boot and microservices.',
+    targetCert: 'Oracle Java (OCP)',
   },
   {
     id: 'devops',
     name: 'DevOps',
     blurb: 'Kubernetes, CI/CD, and infrastructure as code.',
+    targetCert: 'CKA',
   },
   {
     id: 'security',
     name: 'Security',
     blurb: 'OWASP Top 10, pen testing, and secure design.',
+    targetCert: 'CompTIA Security+',
   },
   {
     id: 'data',
     name: 'Data & AI',
     blurb: 'Python, machine learning, and data pipelines.',
+    targetCert: 'AWS ML Specialty',
   },
   {
     id: 'mobile',
@@ -50,25 +57,25 @@ const CLUBS: Club[] = [
 
 const TESTIMONIALS: Testimonial[] = [
   {
-    id: 'sarah',
-    name: 'Sarah J.',
-    role: 'Front-end Lead',
+    id: 'rafiul',
+    name: 'Rafiul H.',
+    role: 'Backend Engineer',
     quote:
-      "The Frontend Club wasn't just about learning React. It was about learning how to think in components at an enterprise scale. I landed my Senior role shortly after finishing my first project here.",
+      'The Java club review sessions changed how I write services. I finally understand the tradeoffs I used to just guess at.',
   },
   {
-    id: 'marcus',
-    name: 'Marcus V.',
+    id: 'nusrat',
+    name: 'Nusrat A.',
     role: 'DevOps Engineer',
     quote:
-      'Having direct access to mentors who manage million-dollar cloud budgets is invaluable. The DevOps curriculum here is practical and battle-tested.',
+      'I joined to prep for the CKA. The weekly labs with the mentors are what got me through it — I passed on the first try.',
   },
   {
-    id: 'elena',
-    name: 'Elena R.',
-    role: 'Security Architect',
+    id: 'tanvir',
+    name: 'Tanvir K.',
+    role: 'Frontend Engineer',
     quote:
-      "Security is often an afterthought in most tutorials. Here, it's baked into every lesson. The peer reviews changed how I approach secure system design.",
+      'Getting real feedback on my PRs every week is the part I would miss most. It is the fastest I have improved in years.',
   },
 ];
 

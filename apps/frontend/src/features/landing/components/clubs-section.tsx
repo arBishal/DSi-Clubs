@@ -60,6 +60,14 @@ export function ClubsSection() {
                       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                         {club.blurb}
                       </p>
+                      {club.targetCert && (
+                        <div className="mt-4 text-xs text-muted-foreground">
+                          Preps for{' '}
+                          <span className="font-medium text-foreground">
+                            {club.targetCert}
+                          </span>
+                        </div>
+                      )}
                     </button>
                   );
                 })}

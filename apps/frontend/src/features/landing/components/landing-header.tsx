@@ -59,8 +59,8 @@ export function LandingHeader({
     >
       <div
         className={cn(
-          'flex w-full items-center justify-between py-5',
-          transparent ? 'px-10' : 'mx-auto max-w-6xl px-6',
+          'flex w-full items-center justify-between py-4',
+          transparent ? 'px-12' : 'mx-auto max-w-6xl px-6',
         )}
       >
         <button

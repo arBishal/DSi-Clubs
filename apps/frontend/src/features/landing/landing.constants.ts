@@ -12,9 +12,9 @@ import type { Benefit, Step } from './landing.types';
 export const HERO = {
   title: 'Skill growth, built into the team',
   subtitle:
-    'DSi Clubs give every engineer a clear path to learn new stacks, work with senior mentors, and track real progress — from first module to certification.',
-  primaryCta: 'Explore our culture',
-  secondaryCta: 'See How It Works',
+    'DSi Klubs give every engineer a clear path: learn new stacks with senior mentors, ship real work, and come out certified.',
+  primaryCta: 'Explore clubs',
+  secondaryCta: 'See how it works',
 } as const;
 
 export const BENEFITS: Benefit[] = [

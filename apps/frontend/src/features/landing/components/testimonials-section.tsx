@@ -36,7 +36,7 @@ export function TestimonialsSection() {
         <SectionTitle
           eyebrow="Success stories"
           title="Where it takes you"
-          subtitle="Engineers who grew their skills — and their careers — through DSi Klubs."
+          subtitle="DSi engineers on what a club changed for them."
           className="mb-20"
         />
         <div className="flex flex-col items-center md:flex-row md:items-stretch md:justify-center">

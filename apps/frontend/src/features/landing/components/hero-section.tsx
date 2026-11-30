@@ -1,10 +1,12 @@
 import { ArrowDown } from 'lucide-react';
+import { useNavigate } from 'react-router';
 
 import { Button } from '@/components/ui/button';
 import { HERO } from '../landing.constants';
 import { useStats } from '../hooks/use-landing';
 
 export function HeroSection() {
+  const navigate = useNavigate();
   const { data: stats = [] } = useStats();
 
   return (
@@ -30,10 +32,22 @@ export function HeroSection() {
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
             {HERO.subtitle}
           </p>
-          <div className="mt-6">
-            <Button size="lg" variant="secondary" asChild>
-              <a href="#why-klubs">
-                {HERO.primaryCta}
+          <div className="mt-6 flex flex-wrap items-center gap-2">
+            <Button
+              size="lg"
+              variant="secondary"
+              onClick={() => navigate('/explore')}
+            >
+              {HERO.primaryCta}
+            </Button>
+            <Button
+              size="lg"
+              variant="ghost"
+              asChild
+              className="text-white hover:bg-white/10 hover:text-white"
+            >
+              <a href="#how-it-works">
+                {HERO.secondaryCta}
                 <ArrowDown className="size-4" />
               </a>
             </Button>

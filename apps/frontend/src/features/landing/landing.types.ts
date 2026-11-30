@@ -25,6 +25,8 @@ export interface Club {
   id: string;
   name: string;
   blurb: string;
+  /** Industry cert the path preps for, if any. Placeholder until real data. */
+  targetCert?: string;
 }
 
 export interface Testimonial {
