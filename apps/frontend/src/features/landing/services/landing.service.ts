@@ -1,4 +1,11 @@
-import type { Club, Faq, Stat, Testimonial } from '../landing.types';
+import type {
+  CertGroup,
+  Club,
+  Faq,
+  Repo,
+  Stat,
+  Testimonial,
+} from '../landing.types';
 
 /**
  * Landing content service.
@@ -100,6 +107,66 @@ const FAQS: Faq[] = [
   },
 ];
 
+const CERTS: CertGroup[] = [
+  {
+    id: 'aws',
+    provider: 'AWS',
+    certs: [
+      { name: 'Cloud Practitioner', count: 14 },
+      { name: 'Solutions Architect', count: 8 },
+      { name: 'Developer Associate', count: 5 },
+    ],
+  },
+  {
+    id: 'cncf',
+    provider: 'Kubernetes · CNCF',
+    certs: [
+      { name: 'KCNA', count: 7 },
+      { name: 'CKA', count: 6 },
+      { name: 'CKAD', count: 4 },
+      { name: 'CKS', count: 2 },
+    ],
+  },
+  {
+    id: 'security',
+    provider: 'Security',
+    certs: [
+      { name: 'CompTIA Security+', count: 6 },
+      { name: 'CEH', count: 3 },
+      { name: 'OSCP', count: 2 },
+    ],
+  },
+  {
+    id: 'qa',
+    provider: 'QA & Testing',
+    certs: [
+      { name: 'ISTQB Foundation', count: 9 },
+      { name: 'ISTQB Advanced', count: 3 },
+    ],
+  },
+];
+
+const REPOS: Repo[] = [
+  {
+    id: 'klubs',
+    name: 'dsi-klubs',
+    description: "The growth tracker you're using right now.",
+    language: 'TypeScript',
+    stars: 128,
+    url: 'https://github.com/arBishal/DSi-Clubs',
+    club: 'Frontend & Backend',
+  },
+  {
+    id: 'k8s-lab-kit',
+    name: 'k8s-lab-kit',
+    description: 'Hands-on Kubernetes labs from the DevOps learning path.',
+    language: 'Go',
+    stars: 86,
+    url: 'https://github.com/dsinnovators/k8s-lab-kit',
+    club: 'DevOps',
+  },
+];
+
 const resolve = <T>(data: T): Promise<T> => Promise.resolve(data);
 
 export const landingService = {
@@ -107,4 +174,6 @@ export const landingService = {
   getClubs: (): Promise<Club[]> => resolve(CLUBS),
   getTestimonials: (): Promise<Testimonial[]> => resolve(TESTIMONIALS),
   getFaqs: (): Promise<Faq[]> => resolve(FAQS),
+  getCertifications: (): Promise<CertGroup[]> => resolve(CERTS),
+  getRepos: (): Promise<Repo[]> => resolve(REPOS),
 };

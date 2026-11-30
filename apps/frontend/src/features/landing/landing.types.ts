@@ -36,6 +36,25 @@ export interface Testimonial {
   quote: string;
 }
 
+/** A public open-source repo a club builds/maintains. */
+export interface Repo {
+  id: string;
+  name: string;
+  description: string;
+  language: string;
+  stars: number;
+  url: string;
+  /** Club(s) that build it. */
+  club: string;
+}
+
+/** A provider and the certifications members hold under it, with counts. */
+export interface CertGroup {
+  id: string;
+  provider: string;
+  certs: { name: string; count: number }[];
+}
+
 export interface Faq {
   id: string;
   question: string;

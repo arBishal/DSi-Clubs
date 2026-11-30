@@ -14,7 +14,7 @@ export const HERO = {
   subtitle:
     'DSi Klubs give every engineer a clear path: learn new stacks with senior mentors, ship real work, and come out certified.',
   primaryCta: 'Explore clubs',
-  secondaryCta: 'See how it works',
+  secondaryCta: 'What you get',
 } as const;
 
 export const BENEFITS: Benefit[] = [

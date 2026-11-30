@@ -9,6 +9,8 @@ export const LANDING_KEYS = {
   clubs: () => [...LANDING_KEYS.all, 'clubs'] as const,
   testimonials: () => [...LANDING_KEYS.all, 'testimonials'] as const,
   faqs: () => [...LANDING_KEYS.all, 'faqs'] as const,
+  certifications: () => [...LANDING_KEYS.all, 'certifications'] as const,
+  repos: () => [...LANDING_KEYS.all, 'repos'] as const,
 };
 
 export function useStats() {
@@ -36,5 +38,19 @@ export function useFaqs() {
   return useQuery({
     queryKey: LANDING_KEYS.faqs(),
     queryFn: landingService.getFaqs,
+  });
+}
+
+export function useCertifications() {
+  return useQuery({
+    queryKey: LANDING_KEYS.certifications(),
+    queryFn: landingService.getCertifications,
+  });
+}
+
+export function useRepos() {
+  return useQuery({
+    queryKey: LANDING_KEYS.repos(),
+    queryFn: landingService.getRepos,
   });
 }

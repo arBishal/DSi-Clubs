@@ -46,7 +46,7 @@ export function HeroSection() {
               asChild
               className="text-white hover:bg-white/10 hover:text-white"
             >
-              <a href="#how-it-works">
+              <a href="#why-klubs">
                 {HERO.secondaryCta}
                 <ArrowDown className="size-4" />
               </a>
